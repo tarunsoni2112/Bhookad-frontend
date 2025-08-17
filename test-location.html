@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Location Feature Test</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background: #f5f5f5;
+        }
+        .test-card {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            margin: 20px 0;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        .success { border-left: 4px solid #10b981; }
+        .info { border-left: 4px solid #3b82f6; }
+        .warning { border-left: 4px solid #f59e0b; }
+        button {
+            background: #ff6b35;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            margin: 5px;
+        }
+        button:hover { background: #e55a2b; }
+        .vendor-list {
+            display: grid;
+            gap: 10px;
+            margin-top: 20px;
+        }
+        .vendor-item {
+            background: #f8f9fa;
+            padding: 15px;
+            border-radius: 8px;
+            border: 1px solid #dee2e6;
+        }
+    </style>
+</head>
+<body>
+    <h1>🗺️ Bhookad Location Feature Test</h1>
+    
+    <div class="test-card info">
+        <h3>📍 Location Feature Status</h3>
+        <p>This page tests the location functionality that has been implemented:</p>
+        <ul>
+            <li>✅ NearbyVendors component created</li>
+            <li>✅ LocationService with GPS and geocoding</li>
+            <li>✅ Database integration with fallback to mock data</li>
+            <li>✅ Added to dock navigation with MapPin icon</li>
+            <li>✅ Contact modal for vendor interaction</li>
+            <li>✅ Supabase integration for real vendor data</li>
+        </ul>
+    </div>
+
+    <div class="test-card success">
+        <h3>🚀 How to Test</h3>
+        <ol>
+            <li><strong>Start your React app:</strong> <code>npm run dev</code></li>
+            <li><strong>Navigate to:</strong> <code>http://localhost:3000/bite/nearby</code></li>
+            <li><strong>Or use the dock navigation:</strong> Click the MapPin icon in the bottom dock</li>
+            <li><strong>Allow location access</strong> when prompted by browser</li>
+            <li><strong>View nearby vendors</strong> and test contact functionality</li>
+        </ol>
+    </div>
+
+    <div class="test-card warning">
+        <h3>🔧 Setup Database (Optional)</h3>
+        <p>To populate your database with test vendors:</p>
+        <button onclick="alert('Run: node setup-location-vendors.js')">
+            Run Database Setup
+        </button>
+        <p><small>This will add 6 test vendors with location data to your Supabase database</small></p>
+    </div>
+
+    <div class="test-card info">
+        <h3>🎯 Features Implemented</h3>
+        <div class="vendor-list">
+            <div class="vendor-item">
+                <strong>📱 GPS Location Detection</strong><br>
+                Uses browser geolocation API to get user's current position
+            </div>
+            <div class="vendor-item">
+                <strong>🗺️ Address Geocoding</strong><br>
+                Converts GPS coordinates to readable addresses using OpenStreetMap
+            </div>
+            <div class="vendor-item">
+                <strong>📏 Distance Calculation</strong><br>
+                Calculates distance between user and vendors using Haversine formula
+            </div>
+            <div class="vendor-item">
+                <strong>🔍 Vendor Search & Filter</strong><br>
+                Search by name, address, or city with radius filtering
+            </div>
+            <div class="vendor-item">
+                <strong>📞 Contact Integration</strong><br>
+                Direct calling, Google Maps directions, and vendor profiles
+            </div>
+            <div class="vendor-item">
+                <strong>💾 Database Integration</strong><br>
+                Saves user location and fetches real vendor data from Supabase
+            </div>
+        </div>
+    </div>
+
+    <div class="test-card success">
+        <h3>✨ Next Steps</h3>
+        <p>Your location feature is ready! You can now:</p>
+        <ul>
+            <li>Test the feature in your React app</li>
+            <li>Add more vendors to the database</li>
+            <li>Customize the UI styling</li>
+            <li>Add vendor menu integration</li>
+            <li>Implement vendor ratings and reviews</li>
+        </ul>
+    </div>
+
+    <script>
+        console.log('🗺️ Location Feature Test Page Loaded');
+        console.log('📍 Navigate to /bite/nearby to test the feature');
+    </script>
+</body>
+</html>

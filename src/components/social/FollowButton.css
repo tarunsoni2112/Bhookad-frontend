@@ -1,0 +1,253 @@
+/* Follow Button Styles */
+.follow-button-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.follow-button {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  white-space: nowrap;
+  position: relative;
+  overflow: hidden;
+}
+
+.follow-button:disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+/* Button Sizes */
+.follow-button.size-small {
+  padding: 0.4rem 0.8rem;
+  font-size: 0.8rem;
+}
+
+.follow-button.size-medium {
+  padding: 0.6rem 1.2rem;
+  font-size: 0.9rem;
+}
+
+.follow-button.size-large {
+  padding: 0.8rem 1.6rem;
+  font-size: 1rem;
+}
+
+/* Button Variants */
+.follow-button.variant-primary {
+  background: linear-gradient(135deg, #FF6B35, #f7931e);
+  color: white;
+  border: 2px solid transparent;
+}
+
+.follow-button.variant-primary:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(255, 107, 53, 0.3);
+}
+
+.follow-button.variant-primary.following {
+  background: rgba(107, 114, 128, 0.1);
+  color: #374151;
+  border: 2px solid #e5e7eb;
+}
+
+.follow-button.variant-primary.following:hover:not(:disabled) {
+  background: rgba(239, 68, 68, 0.1);
+  color: #ef4444;
+  border-color: #ef4444;
+  transform: translateY(-1px);
+}
+
+.follow-button.variant-secondary {
+  background: white;
+  color: #FF6B35;
+  border: 2px solid #FF6B35;
+}
+
+.follow-button.variant-secondary:hover:not(:disabled) {
+  background: rgba(255, 107, 53, 0.1);
+  transform: translateY(-1px);
+}
+
+.follow-button.variant-secondary.following {
+  background: #10b981;
+  color: white;
+  border-color: #10b981;
+}
+
+.follow-button.variant-secondary.following:hover:not(:disabled) {
+  background: #ef4444;
+  border-color: #ef4444;
+}
+
+.follow-button.variant-minimal {
+  background: none;
+  color: #FF6B35;
+  border: 1px solid #e5e7eb;
+  padding: 0.4rem 0.8rem;
+  font-size: 0.8rem;
+}
+
+.follow-button.variant-minimal:hover:not(:disabled) {
+  background: rgba(255, 107, 53, 0.1);
+  border-color: #FF6B35;
+}
+
+.follow-button.variant-minimal.following {
+  color: #10b981;
+  border-color: #10b981;
+}
+
+.follow-button.variant-minimal.following:hover:not(:disabled) {
+  color: #ef4444;
+  border-color: #ef4444;
+  background: rgba(239, 68, 68, 0.05);
+}
+
+/* Loading State */
+.follow-button.loading {
+  pointer-events: none;
+}
+
+.follow-button .spin {
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+/* Button Text */
+.button-text {
+  transition: all 0.3s ease;
+}
+
+.follow-button.following .button-text {
+  position: relative;
+}
+
+.follow-button.following:hover .button-text::before {
+  content: 'Unfollow';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: inherit;
+}
+
+/* Followers Count */
+.followers-count {
+  font-size: 0.7rem;
+  color: #666;
+  text-align: center;
+  font-weight: 500;
+}
+
+/* Hover Effects */
+.follow-button::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.2),
+    transparent
+  );
+  transition: left 0.5s;
+}
+
+.follow-button:hover::before {
+  left: 100%;
+}
+
+/* Success Animation */
+.follow-button.success {
+  animation: successPulse 0.6s ease-out;
+}
+
+@keyframes successPulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+  100% { transform: scale(1); }
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+  .follow-button.size-large {
+    padding: 0.6rem 1.2rem;
+    font-size: 0.9rem;
+  }
+  
+  .follow-button.size-medium {
+    padding: 0.5rem 1rem;
+    font-size: 0.85rem;
+  }
+  
+  .follow-button.size-small {
+    padding: 0.35rem 0.7rem;
+    font-size: 0.75rem;
+  }
+  
+  .followers-count {
+    font-size: 0.65rem;
+  }
+}
+
+/* Dark Mode Support */
+@media (prefers-color-scheme: dark) {
+  .follow-button.variant-secondary {
+    background: #1f2937;
+    border-color: #374151;
+  }
+  
+  .follow-button.variant-minimal {
+    border-color: #374151;
+  }
+  
+  .followers-count {
+    color: #9ca3af;
+  }
+}
+
+/* Accessibility */
+.follow-button:focus {
+  outline: 2px solid #FF6B35;
+  outline-offset: 2px;
+}
+
+.follow-button:focus:not(:focus-visible) {
+  outline: none;
+}
+
+/* High Contrast Mode */
+@media (prefers-contrast: high) {
+  .follow-button {
+    border-width: 2px;
+  }
+  
+  .follow-button.variant-primary {
+    background: #000;
+    color: #fff;
+    border-color: #000;
+  }
+  
+  .follow-button.variant-secondary {
+    background: #fff;
+    color: #000;
+    border-color: #000;
+  }
+}

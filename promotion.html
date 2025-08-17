@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bhookad - Premium Promotional Wall</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <a href="/">
+                        <h1>Bhookad</h1>
+                    </a>
+                </div>
+                <nav class="nav">
+                    <a href="/" class="nav-link">Home</a>
+                    <a href="/#how-it-works" class="nav-link">How it Works</a>
+                    <a href="/#vendors" class="nav-link">Vendors</a>
+                    <a href="/#vloggers" class="nav-link">Vloggers</a>
+                    <a href="/promotion.html" class="nav-link">Promotion</a>
+                </nav>
+                <div class="header-actions">
+                    <a href="/login" class="btn-login">Login</a>
+                    <a href="/register" class="btn-signup">Sign Up</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+
+
+    <!-- Featured Vendors Section -->
+    <section class="featured-vendors" id="vendors">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">
+                    <i class="fas fa-star"></i>
+                    Featured Premium Vendors
+                </h2>
+                <p class="section-subtitle">
+                    Discover amazing food vendors who've boosted their business with premium promotion
+                </p>
+            </div>
+
+            <div class="vendors-container" id="vendorsContainer">
+                <!-- Vendors will be loaded here dynamically -->
+            </div>
+
+            <div class="loading-indicator" id="loadingIndicator">
+                <i class="fas fa-spinner fa-spin"></i>
+                <span>Loading more vendors...</span>
+            </div>
+        </div>
+    </section>
+
+
+
+    <script src="script.js"></script>
+</body>
+</html>

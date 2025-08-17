@@ -1,0 +1,106 @@
+.click-spark-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 9999;
+}
+
+.spark-burst {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+}
+
+.spark {
+  position: absolute;
+  width: 4px;
+  height: 4px;
+  background: linear-gradient(45deg, #ff6b35, #ffa500, #ff1744, #e91e63);
+  border-radius: 50%;
+  animation: sparkFly 0.8s ease-out forwards;
+  animation-delay: var(--delay);
+  transform: rotate(var(--angle));
+  box-shadow: 0 0 6px rgba(255, 107, 53, 0.8);
+}
+
+.spark::before {
+  content: '';
+  position: absolute;
+  width: 2px;
+  height: 12px;
+  background: linear-gradient(to bottom, 
+    rgba(255, 107, 53, 1), 
+    rgba(255, 107, 53, 0)
+  );
+  top: -8px;
+  left: 1px;
+  border-radius: 1px;
+}
+
+@keyframes sparkFly {
+  0% {
+    transform: rotate(var(--angle)) translateY(0) scale(1);
+    opacity: 1;
+  }
+  50% {
+    opacity: 1;
+  }
+  100% {
+    transform: rotate(var(--angle)) translateY(-40px) scale(0);
+    opacity: 0;
+  }
+}
+
+/* Different spark colors for variety */
+.spark:nth-child(1) { 
+  background: linear-gradient(45deg, #ff6b35, #ffa500);
+  box-shadow: 0 0 6px rgba(255, 107, 53, 0.8);
+}
+.spark:nth-child(2) { 
+  background: linear-gradient(45deg, #e91e63, #ff1744);
+  box-shadow: 0 0 6px rgba(233, 30, 99, 0.8);
+}
+.spark:nth-child(3) { 
+  background: linear-gradient(45deg, #ffa500, #ff8f00);
+  box-shadow: 0 0 6px rgba(255, 165, 0, 0.8);
+}
+.spark:nth-child(4) { 
+  background: linear-gradient(45deg, #ff5722, #ff3d00);
+  box-shadow: 0 0 6px rgba(255, 87, 34, 0.8);
+}
+.spark:nth-child(5) { 
+  background: linear-gradient(45deg, #ff6b35, #ffa500);
+  box-shadow: 0 0 6px rgba(255, 107, 53, 0.8);
+}
+.spark:nth-child(6) { 
+  background: linear-gradient(45deg, #e91e63, #ff1744);
+  box-shadow: 0 0 6px rgba(233, 30, 99, 0.8);
+}
+.spark:nth-child(7) { 
+  background: linear-gradient(45deg, #ffa500, #ff8f00);
+  box-shadow: 0 0 6px rgba(255, 165, 0, 0.8);
+}
+.spark:nth-child(8) { 
+  background: linear-gradient(45deg, #ff5722, #ff3d00);
+  box-shadow: 0 0 6px rgba(255, 87, 34, 0.8);
+}
+
+/* Enhanced spark effect with tail */
+.spark::before {
+  animation: sparkTail 0.8s ease-out forwards;
+  animation-delay: var(--delay);
+}
+
+@keyframes sparkTail {
+  0% {
+    opacity: 1;
+    height: 12px;
+  }
+  100% {
+    opacity: 0;
+    height: 4px;
+  }
+}

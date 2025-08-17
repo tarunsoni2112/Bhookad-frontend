@@ -1,0 +1,324 @@
+/* Modern Bite Home Styles */
+.bite-home-modern {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 0;
+}
+
+/* Filter Tabs */
+.filter-tabs {
+  display: flex;
+  gap: 0.5rem;
+  padding: 1rem 0;
+  margin-bottom: 1rem;
+  border-bottom: 1px solid #dbdbdb;
+  background: white;
+  position: sticky;
+  top: 80px;
+  z-index: 50;
+}
+
+.filter-tab {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1rem;
+  border: none;
+  background: none;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: #8e8e8e;
+}
+
+.filter-tab:hover {
+  background: #f5f5f5;
+  color: #262626;
+}
+
+.filter-tab.active {
+  background: #FF6B35;
+  color: white;
+}
+
+.tab-icon {
+  font-size: 1rem;
+}
+
+.tab-label {
+  font-weight: 600;
+}
+
+/* Stories Container */
+.stories-container {
+  margin-bottom: 1.5rem;
+  background: red !important;
+  border-radius: 12px;
+  padding: 1rem;
+  border: 1px solid #dbdbdb;
+  min-height: 100px !important;
+  display: block !important;
+}
+
+/* Modern Posts Feed - Instagram Style */
+.bite-center-feed .modern-posts-feed {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 2rem !important;
+  max-width: 470px !important;
+  margin: 0 auto !important;
+  background: yellow !important;
+  padding: 20px !important;
+  border: 5px solid red !important;
+}
+
+/* Modern Post Card - Instagram Style */
+.bite-center-feed .modern-post-card {
+  background: blue !important;
+  border-radius: 8px !important;
+  border: 3px solid green !important;
+  overflow: hidden !important;
+  transition: all 0.2s ease !important;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05) !important;
+}
+
+.bite-center-feed .modern-post-card:hover {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1) !important;
+}
+
+/* Modern Post Header - Instagram Style */
+.modern-post-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.75rem 1rem;
+}
+
+.post-user-info {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.modern-user-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.user-details {
+  flex: 1;
+}
+
+.modern-user-name {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #262626;
+  margin: 0 0 0.25rem 0;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.verified-badge {
+  background: #1da1f2;
+  color: white;
+  border-radius: 50%;
+  width: 16px;
+  height: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.7rem;
+  font-weight: 700;
+}
+
+.post-metadata {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.8rem;
+  color: #8e8e8e;
+}
+
+.location, .timestamp {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.post-options {
+  background: none;
+  border: none;
+  padding: 0.5rem;
+  border-radius: 50%;
+  cursor: pointer;
+  color: #8e8e8e;
+  transition: all 0.2s ease;
+}
+
+.post-options:hover {
+  background: #f5f5f5;
+  color: #262626;
+}
+
+/* Modern Post Content - Instagram Style */
+.modern-post-content {
+  padding: 0 1rem 0.75rem;
+}
+
+.post-text {
+  font-size: 0.95rem;
+  line-height: 1.5;
+  color: #262626;
+  margin: 0 0 1rem 0;
+}
+
+.post-image-container {
+  border-radius: 0;
+  overflow: hidden;
+  margin-top: 1rem;
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+}
+
+.modern-post-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+/* Modern Post Actions - Instagram Style */
+.modern-post-actions {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.5rem 1rem;
+  border-top: none;
+}
+
+.modern-action-btn {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  background: none;
+  border: none;
+  padding: 0.4rem 0.8rem;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: #262626;
+}
+
+.modern-action-btn:hover {
+  background: rgba(0, 0, 0, 0.05);
+  transform: scale(1.02);
+}
+
+.like-btn.liked {
+  color: #ff3040;
+}
+
+.like-btn:hover {
+  background: rgba(255, 48, 64, 0.1);
+  color: #ff3040;
+}
+
+.comment-btn:hover {
+  background: rgba(0, 149, 246, 0.1);
+  color: #0095f6;
+}
+
+.share-btn:hover {
+  background: rgba(0, 200, 83, 0.1);
+  color: #00c853;
+}
+
+/* Loading State */
+.modern-loading-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  padding: 2rem;
+  color: #8e8e8e;
+}
+
+.loading-spinner {
+  width: 32px;
+  height: 32px;
+  border: 3px solid #f5f5f5;
+  border-top: 3px solid #FF6B35;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .bite-home-modern {
+    padding: 0 0.5rem;
+  }
+  
+  .filter-tabs {
+    padding: 0.75rem 0.5rem;
+    gap: 0.25rem;
+  }
+  
+  .filter-tab {
+    padding: 0.5rem 0.75rem;
+    font-size: 0.8rem;
+  }
+  
+  .modern-post-header {
+    padding: 0.75rem;
+  }
+  
+  .modern-post-content {
+    padding: 0 0.75rem 0.75rem;
+  }
+  
+  .modern-post-actions {
+    padding: 0.5rem 0.75rem;
+  }
+  
+  .modern-action-btn {
+    padding: 0.5rem;
+    font-size: 0.8rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .filter-tabs {
+    overflow-x: auto;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+  }
+  
+  .filter-tabs::-webkit-scrollbar {
+    display: none;
+  }
+  
+  .filter-tab {
+    flex-shrink: 0;
+  }
+  
+  .post-metadata {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.25rem;
+  }
+}

@@ -1,0 +1,13 @@
+This folder will contain Indian street food images.
+
+For now, we're using emoji fallbacks, but real images should be added here:
+- pani-puri.jpg
+- chaat.jpg  
+- samosa.jpg
+- biryani.jpg
+- dosa.jpg
+- vada-pav.jpg
+- momos.jpg
+- chole-bhature.jpg
+
+These images should be high-quality photos of authentic Indian street food.

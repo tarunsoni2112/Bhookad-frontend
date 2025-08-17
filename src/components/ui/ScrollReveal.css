@@ -1,0 +1,197 @@
+/* Scroll Reveal Animations */
+.scroll-reveal {
+  transition: all var(--animation-duration, 0.8s) cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  transition-delay: var(--animation-delay, 0s);
+}
+
+/* Base States */
+.scroll-reveal.hidden {
+  opacity: 0;
+}
+
+.scroll-reveal.visible {
+  opacity: 1;
+}
+
+/* Fade In Up */
+.scroll-reveal.fadeInUp.hidden {
+  opacity: 0;
+  transform: translateY(60px);
+}
+
+.scroll-reveal.fadeInUp.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Fade In Down */
+.scroll-reveal.fadeInDown.hidden {
+  opacity: 0;
+  transform: translateY(-60px);
+}
+
+.scroll-reveal.fadeInDown.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Fade In Left */
+.scroll-reveal.fadeInLeft.hidden {
+  opacity: 0;
+  transform: translateX(-60px);
+}
+
+.scroll-reveal.fadeInLeft.visible {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+/* Fade In Right */
+.scroll-reveal.fadeInRight.hidden {
+  opacity: 0;
+  transform: translateX(60px);
+}
+
+.scroll-reveal.fadeInRight.visible {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+/* Scale In */
+.scroll-reveal.scaleIn.hidden {
+  opacity: 0;
+  transform: scale(0.8);
+}
+
+.scroll-reveal.scaleIn.visible {
+  opacity: 1;
+  transform: scale(1);
+}
+
+/* Zoom In */
+.scroll-reveal.zoomIn.hidden {
+  opacity: 0;
+  transform: scale(0.3);
+}
+
+.scroll-reveal.zoomIn.visible {
+  opacity: 1;
+  transform: scale(1);
+}
+
+/* Slide In Up */
+.scroll-reveal.slideInUp.hidden {
+  opacity: 0;
+  transform: translateY(100px);
+}
+
+.scroll-reveal.slideInUp.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Flip In X */
+.scroll-reveal.flipInX.hidden {
+  opacity: 0;
+  transform: perspective(400px) rotateX(90deg);
+}
+
+.scroll-reveal.flipInX.visible {
+  opacity: 1;
+  transform: perspective(400px) rotateX(0deg);
+}
+
+/* Bounce In */
+.scroll-reveal.bounceIn.hidden {
+  opacity: 0;
+  transform: scale(0.3);
+}
+
+.scroll-reveal.bounceIn.visible {
+  opacity: 1;
+  transform: scale(1);
+  animation: bounceIn var(--animation-duration, 0.8s) cubic-bezier(0.215, 0.61, 0.355, 1);
+}
+
+@keyframes bounceIn {
+  0% {
+    opacity: 0;
+    transform: scale(0.3);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.05);
+  }
+  70% {
+    transform: scale(0.9);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* Rotate In */
+.scroll-reveal.rotateIn.hidden {
+  opacity: 0;
+  transform: rotate(-200deg);
+}
+
+.scroll-reveal.rotateIn.visible {
+  opacity: 1;
+  transform: rotate(0deg);
+}
+
+/* Fade In */
+.scroll-reveal.fadeIn.hidden {
+  opacity: 0;
+}
+
+.scroll-reveal.fadeIn.visible {
+  opacity: 1;
+}
+
+/* Slide In Left */
+.scroll-reveal.slideInLeft.hidden {
+  opacity: 0;
+  transform: translateX(-100px);
+}
+
+.scroll-reveal.slideInLeft.visible {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+/* Slide In Right */
+.scroll-reveal.slideInRight.hidden {
+  opacity: 0;
+  transform: translateX(100px);
+}
+
+.scroll-reveal.slideInRight.visible {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+/* Stagger Animation Support */
+.scroll-reveal.stagger-1 { transition-delay: calc(var(--animation-delay, 0s) + 0.1s); }
+.scroll-reveal.stagger-2 { transition-delay: calc(var(--animation-delay, 0s) + 0.2s); }
+.scroll-reveal.stagger-3 { transition-delay: calc(var(--animation-delay, 0s) + 0.3s); }
+.scroll-reveal.stagger-4 { transition-delay: calc(var(--animation-delay, 0s) + 0.4s); }
+.scroll-reveal.stagger-5 { transition-delay: calc(var(--animation-delay, 0s) + 0.5s); }
+
+/* Reduced Motion Support */
+@media (prefers-reduced-motion: reduce) {
+  .scroll-reveal {
+    transition: opacity 0.3s ease !important;
+    transform: none !important;
+  }
+  
+  .scroll-reveal.hidden {
+    opacity: 0;
+  }
+  
+  .scroll-reveal.visible {
+    opacity: 1;
+  }
+}

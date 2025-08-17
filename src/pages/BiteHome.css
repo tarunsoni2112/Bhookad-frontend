@@ -1,0 +1,326 @@
+/* Bite Home Styles */
+.bite-home {
+  padding-bottom: 2rem;
+}
+
+/* Stories Section */
+.bite-stories {
+  display: flex;
+  gap: 1rem;
+  padding: 1rem 0;
+  overflow-x: auto;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  margin-bottom: 1rem;
+}
+
+.bite-stories::-webkit-scrollbar {
+  display: none;
+}
+
+.story-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  min-width: 70px;
+  cursor: pointer;
+}
+
+.story-avatar {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #FF6B35, #f7931e);
+  padding: 3px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.story-avatar img {
+  width: 54px;
+  height: 54px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid white;
+}
+
+.add-story .story-avatar {
+  background: rgba(255, 255, 255, 0.3);
+  border: 2px dashed rgba(255, 107, 53, 0.5);
+}
+
+.add-story .story-avatar span {
+  font-size: 1.5rem;
+  color: #FF6B35;
+  font-weight: bold;
+}
+
+.story-label {
+  font-size: 0.75rem;
+  color: #333;
+  text-align: center;
+  font-weight: 500;
+  max-width: 70px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* Posts Feed */
+.bite-feed {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.bite-post {
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  transition: transform 0.3s ease;
+}
+
+.bite-post:hover {
+  transform: translateY(-2px);
+}
+
+/* Post Header */
+.post-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem;
+}
+
+.post-user {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.user-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.user-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.user-name {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #333;
+  margin: 0;
+}
+
+.post-meta {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.75rem;
+  color: #666;
+}
+
+.post-location {
+  color: #FF6B35;
+  font-weight: 500;
+}
+
+.post-time::before {
+  content: "•";
+  margin-right: 0.5rem;
+}
+
+.user-badge {
+  padding: 0.25rem 0.5rem;
+  border-radius: 12px;
+  font-size: 0.7rem;
+  font-weight: 600;
+}
+
+.user-badge.vendor {
+  background: rgba(255, 107, 53, 0.1);
+  color: #FF6B35;
+}
+
+.user-badge.vlogger {
+  background: rgba(247, 147, 30, 0.1);
+  color: #f7931e;
+}
+
+.user-badge.user {
+  background: rgba(156, 163, 175, 0.1);
+  color: #6b7280;
+}
+
+/* Post Content */
+.post-content {
+  padding: 0 1rem 1rem;
+}
+
+.post-content p {
+  margin: 0;
+  line-height: 1.5;
+  color: #333;
+}
+
+/* Post Image */
+.post-image {
+  width: 100%;
+  max-height: 400px;
+  overflow: hidden;
+}
+
+.post-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Post Actions */
+.post-actions {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem;
+  border-top: 1px solid #f3f4f6;
+}
+
+.action-btn {
+  background: none;
+  border: none;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.85rem;
+  color: #666;
+  cursor: pointer;
+  padding: 0.5rem;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.action-btn:hover {
+  background: rgba(255, 107, 53, 0.1);
+  color: #FF6B35;
+}
+
+.like-btn:hover {
+  background: rgba(239, 68, 68, 0.1);
+  color: #ef4444;
+}
+
+/* Food Tags */
+.post-tags {
+  padding: 0 1rem 1rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.food-tag {
+  background: rgba(255, 107, 53, 0.1);
+  color: #FF6B35;
+  padding: 0.25rem 0.75rem;
+  border-radius: 12px;
+  font-size: 0.8rem;
+  font-weight: 500;
+}
+
+/* Error State */
+.bite-error {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  padding: 2rem;
+  color: #ef4444;
+  text-align: center;
+}
+
+.bite-error button {
+  background: #FF6B35;
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+/* Loading */
+.bite-loading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  padding: 2rem;
+  color: #666;
+}
+
+.loading-spinner {
+  width: 32px;
+  height: 32px;
+  border: 3px solid rgba(255, 107, 53, 0.3);
+  border-top: 3px solid #FF6B35;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+  .bite-stories {
+    padding: 0.75rem 0;
+    gap: 0.75rem;
+  }
+  
+  .story-avatar {
+    width: 50px;
+    height: 50px;
+  }
+  
+  .story-avatar img {
+    width: 44px;
+    height: 44px;
+  }
+  
+  .story-label {
+    font-size: 0.7rem;
+    max-width: 50px;
+  }
+  
+  .bite-feed {
+    gap: 1rem;
+  }
+  
+  .post-header {
+    padding: 0.75rem;
+  }
+  
+  .post-content {
+    padding: 0 0.75rem 0.75rem;
+  }
+  
+  .post-actions {
+    padding: 0.75rem;
+    gap: 0.75rem;
+  }
+  
+  .action-btn {
+    font-size: 0.8rem;
+    padding: 0.4rem;
+  }
+}
